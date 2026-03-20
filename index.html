@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio - Desenvolvedor Web</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- NAVEGAÇÃO PRINCIPAL -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="#home">Portfólio</a>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item">
+                    <a href="#sobre" class="nav-link">Sobre mim</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#formacao" class="nav-link">Formação</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#portfolio" class="nav-link">Portfólio</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contato" class="nav-link">Contato</a>
+                </li>
+            </ul>
+            <!-- Botão de menu responsivo -->
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- SEÇÃO HOME -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Bem-vindo ao meu Portfólio</h1>
+            <p>Desenvolvedor Web | Designer | Inovador</p>
+            <a href="#sobre" class="btn btn-primary">Conheça meu trabalho</a>
+        </div>
+    </section>
+
+    <!-- SEÇÃO SOBRE MIM -->
+    <section id="sobre" class="section">
+        <div class="container">
+            <h2>Sobre mim</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        Olá! Meu nome é <strong>Nikolle Rosa</strong> e sou um desenvolvedor web apaixonado por criar 
+                        soluções inovadoras e interfaces intuitivas. Com experiência em HTML5, CSS3 e JavaScript, 
+                        dedico-me a construir websites responsivos e funcionais que oferecem excelente experiência ao usuário.
+                    </p>
+                    <p>
+                        Sou um profissional dedicado, sempre buscando aprender novas tecnologias e melhorar minhas 
+                        habilidades. Gosto de trabalhar em projetos desafiadores que me permitam crescer profissionalmente 
+                        e contribuir para o sucesso das equipes.
+                    </p>
+                    <h3>Hobbies e Interesses</h3>
+                    <ul class="hobbies-list">
+                        <li>📚 Leitura de artigos sobre tecnologia</li>
+                        <li>🎮 Desenvolvimento de pequenos projetos pessoais</li>
+                        <li>🏃 Atividades físicas e esportes</li>
+                        <li>🎨 Design e criatividade</li>
+                        <li>🌍 Exploração de novas culturas</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO FORMAÇÃO -->
+    <section id="formacao" class="section section-alt">
+        <div class="container">
+            <h2>Formação</h2>
+            <div class="formacao-grid">
+                <!-- Educação -->
+                <div class="formacao-card">
+                    <h3>Educação</h3>
+                    <div class="formacao-item">
+                        <h4>Bacharelado em Ciência da Computação</h4>
+                        <p class="instituicao">Universidade Federal - 2020 a 2024</p>
+                        <p class="descricao">Formação completa em desenvolvimento de software, algoritmos, estruturas de dados e engenharia de software.</p>
+                    </div>
+                    <div class="formacao-item">
+                        <h4>Técnico em Informática</h4>
+                        <p class="instituicao">Instituto Federal - 2018 a 2020</p>
+                        <p class="descricao">Fundamentos de programação, redes de computadores e manutenção de sistemas.</p>
+                    </div>
+                </div>
+
+                <!-- Cursos -->
+                <div class="formacao-card">
+                    <h3>Cursos e Certificações</h3>
+                    <div class="formacao-item">
+                        <h4>Desenvolvimento Web Completo</h4>
+                        <p class="instituicao">Plataforma Online - 2023</p>
+                        <p class="descricao">HTML5, CSS3, JavaScript, Responsive Design e boas práticas de desenvolvimento.</p>
+                    </div>
+                    <div class="formacao-item">
+                        <h4>JavaScript Avançado</h4>
+                        <p class="instituicao">Udemy - 2023</p>
+                        <p class="descricao">Programação orientada a objetos, async/await, e padrões de design em JavaScript.</p>
+                    </div>
+                </div>
+
+                <!-- Idiomas -->
+                <div class="formacao-card">
+                    <h3>Idiomas</h3>
+                    <div class="idioma-item">
+                        <span class="idioma-nome">Português</span>
+                        <div class="nivel-barra">
+                            <div class="nivel-preenchido" style="width: 100%"></div>
+                        </div>
+                        <span class="nivel-texto">Nativo</span>
+                    </div>
+                    <div class="idioma-item">
+                        <span class="idioma-nome">Inglês</span>
+                        <div class="nivel-barra">
+                            <div class="nivel-preenchido" style="width: 85%"></div>
+                        </div>
+                        <span class="nivel-texto">Avançado</span>
+                    </div>
+                    <div class="idioma-item">
+                        <span class="idioma-nome">Espanhol</span>
+                        <div class="nivel-barra">
+                            <div class="nivel-preenchido" style="width: 60%"></div>
+                        </div>
+                        <span class="nivel-texto">Intermediário</span>
+                    </div>
+                </div>
+
+                <!-- Habilidades -->
+                <div class="formacao-card">
+                    <h3>Habilidades Técnicas</h3>
+                    <div class="skills-container">
+                        <span class="skill-badge">HTML5</span>
+                        <span class="skill-badge">CSS3</span>
+                        <span class="skill-badge">JavaScript</span>
+                        <span class="skill-badge">Responsive Design</span>
+                        <span class="skill-badge">Git</span>
+                        <span class="skill-badge">GitHub</span>
+                        <span class="skill-badge">SEO</span>
+                        <span class="skill-badge">Web Performance</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO PORTFÓLIO -->
+    <section id="portfolio" class="section">
+        <div class="container">
+            <h2>Portfólio</h2>
+            <p class="section-subtitle">Conheça alguns dos meus projetos realizados</p>
+            <div class="portfolio-grid">
+                <!-- Projeto 1 -->
+                <div class="portfolio-card">
+                    <div class="portfolio-image">
+                        <img src="https://via.placeholder.com/300x200?text=Projeto+1" alt="Projeto 1">
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Landing Page Responsiva</h3>
+                        <p>Uma landing page moderna e responsiva para uma agência digital, desenvolvida com HTML5, CSS3 e JavaScript puro.</p>
+                        <div class="portfolio-tags">
+                            <span class="tag">HTML5</span>
+                            <span class="tag">CSS3</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                        <a href="#" class="btn btn-secondary" target="_blank">Ver Projeto</a>
+                    </div>
+                </div>
+
+                <!-- Projeto 2 -->
+                <div class="portfolio-card">
+                    <div class="portfolio-image">
+                        <img src="https://via.placeholder.com/300x200?text=Projeto+2" alt="Projeto 2">
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Dashboard Interativo</h3>
+                        <p>Dashboard com gráficos e dados interativos, desenvolvido com JavaScript vanilla para visualização de informações em tempo real.</p>
+                        <div class="portfolio-tags">
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">Canvas</span>
+                            <span class="tag">Dados</span>
+                        </div>
+                        <a href="#" class="btn btn-secondary" target="_blank">Ver Projeto</a>
+                    </div>
+                </div>
+
+                <!-- Projeto 3 -->
+                <div class="portfolio-card">
+                    <div class="portfolio-image">
+                        <img src="https://via.placeholder.com/300x200?text=Projeto+3" alt="Projeto 3">
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>E-commerce Funcional</h3>
+                        <p>Plataforma de e-commerce com carrinho de compras, filtros de produtos e sistema de pagamento simulado.</p>
+                        <div class="portfolio-tags">
+                            <span class="tag">HTML5</span>
+                            <span class="tag">CSS3</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                        <a href="#" class="btn btn-secondary" target="_blank">Ver Projeto</a>
+                    </div>
+                </div>
+
+                <!-- Projeto 4 -->
+                <div class="portfolio-card">
+                    <div class="portfolio-image">
+                        <img src="https://via.placeholder.com/300x200?text=Projeto+4" alt="Projeto 4">
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Aplicativo de Tarefas</h3>
+                        <p>Aplicativo web para gerenciamento de tarefas com armazenamento local (localStorage) e interface intuitiva.</p>
+                        <div class="portfolio-tags">
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">localStorage</span>
+                            <span class="tag">UI/UX</span>
+                        </div>
+                        <a href="#" class="btn btn-secondary" target="_blank">Ver Projeto</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO CONTATO -->
+    <section id="contato" class="section section-alt">
+        <div class="container">
+            <h2>Entre em Contato</h2>
+            <p class="section-subtitle">Deixe uma mensagem e entrarei em contato em breve</p>
+            
+            <div class="contact-wrapper">
+                <form id="contactForm" class="contact-form" novalidate>
+                    <div class="form-group">
+                        <label for="nome">Nome Completo *</label>
+                        <input 
+                            type="text" 
+                            id="nome" 
+                            name="nome" 
+                            placeholder="Seu nome completo"
+                            required
+                        >
+                        <span class="error-message" id="nomeError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input 
+                            type="email" 
+                            id="email" 
+                            name="email" 
+                            placeholder="seu.email@exemplo.com"
+                            required
+                        >
+                        <span class="error-message" id="emailError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="mensagem">Mensagem *</label>
+                        <textarea 
+                            id="mensagem" 
+                            name="mensagem" 
+                            placeholder="Escreva sua mensagem aqui..."
+                            rows="6"
+                            required
+                        ></textarea>
+                        <span class="error-message" id="mensagemError"></span>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-submit">Enviar Mensagem</button>
+                </form>
+
+                <!-- Modal de sucesso -->
+                <div id="successModal" class="modal">
+                    <div class="modal-content">
+                        <span class="close">&times;</span>
+                        <h3>Sucesso!</h3>
+                        <p>Sua mensagem foi enviada com sucesso. Obrigado por entrar em contato!</p>
+                        <button class="btn btn-primary" id="closeModalBtn">Fechar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- RODAPÉ -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Nikolle Rosa. Todos os direitos reservados.</p>
+            <div class="social-links">
+                <a href="https://github.com" target="_blank" title="GitHub">GitHub</a>
+                <a href="https://linkedin.com" target="_blank" title="LinkedIn">LinkedIn</a>
+                <a href="https://twitter.com" target="_blank" title="Twitter">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
